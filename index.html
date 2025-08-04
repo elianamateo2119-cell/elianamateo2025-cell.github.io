@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Tienda</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header>
+			<h1>Tienda Max</h1>
+
+			<div class="container-icon">
+				<svg
+					xmlns="http://www.w3.org/2000/svg"
+					fill="none"
+					viewBox="0 0 24 24"
+					stroke-width="1.5"
+					stroke="currentColor"
+					class="icon-cart"
+				>
+					<path
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						d="M15.75 10.5V6a3.75 3.75 0 10-7.5 
+                        0v4.5m11.356-1.993l1.263 12c.07.665-.45
+                         1.243-1.119 1.243H4.25a1.125 1.125 0
+                         01-1.12-1.243l1.264-12A1.125 1.125 0
+                         015.513 7.5h12.974c.576 0 1.059.435 1.119
+                         1.007zM8.625 10.5a.375.375 0 11-.75 0  .375.375
+                          0 01.75 0zm7.5 0a.375.375 0 11-.75S
+                           0 .375.375 0 01.75 0z"
+					/>
+				</svg>
+				<div class="count-products">
+					<span id="contador-productos">0</span>
+				</div>
+
+				<div class="container-cart-products hidden-cart">
+					<div class="cart-product">
+						<div class="info-cart-product">
+                            <span class="cantidad-producto-carrito">1</span>
+                            <p class="titulo-producto-carrito">Zapatos Nike</p>
+                            <span class="precio-producto-carrito">Q850</span>
+                        </div>
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							fill="none"
+							viewBox="0 0 24 24"
+							stroke-width="1.5"
+							stroke="currentColor"
+							class="icon-close"
+						>
+							<path
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								d="M6 18L18 6M6 6l12 12"
+							/>
+						</svg>
+					</div>
+                    <div class="cart-total">
+                        <h3>Total:</h3>
+                        <span class="total-pagar">Q900</span>
+                    </div>
+				</div>
+			</div>
+		</header>
+		<div class="container-items">
+			<div class="item">
+				<figure>
+					<img
+						src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tenis Nike</h2>
+					<p class="price">Q899</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+			<div class="item">
+				<figure>
+					<img
+						src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Audifonos</h2>
+					<p class="price">Q2,000</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+			<div class="item">
+				<figure>
+					<img
+						src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1099&q=80"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Reloj</h2>
+					<p class="price">Q480 </p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+			<div class="item">
+				<figure>
+					<img
+						src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=764&q=80"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Smartwatch</h2>
+					<p class="price">Q1,790</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images1.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Calcetines </h2>
+					<p class="price">Q150</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+			<div class="item">
+				<figure>
+					<img
+						src="images2.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Mochila</h2>
+					<p class="price">Q399</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+			<div class="item">
+				<figure>
+					<img
+						src="images3.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Sapatos</h2>
+					<p class="price">Q2,300</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images13.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tenis</h2>
+					<p class="price">Q2,300</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images14.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Pantalon pink</h2>
+					<p class="price">Q215</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+           
+			<div class="item">
+				<figure>
+					<img
+						src="images24.avif"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Zapatos Nike</h2>
+					<p class="price">Q870</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+           <div class="item">
+				<figure>
+					<img
+						src="images11.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Pantaloneta Dama</h2>
+					<p class="price">Q170</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Perfume</h2>
+					<p class="price">Q350</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+		</div>
+
+
+
+
+		<h1>OFERTAS 50%</h1>
+
+				</svg>
+				<div class="count-products">
+					<span id="contador-productos">0</span>
+				</div>
+
+				<div class="container-cart-products hidden-cart">
+					<div class="cart-product">
+						<div class="info-cart-product">
+                            <span class="cantidad-producto-carrito">1</span>
+                            <p class="titulo-producto-carrito">Zapatos Nike</p>
+                            <span class="precio-producto-carrito">Q850</span>
+                        </div>
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							fill="none"
+							viewBox="0 0 24 24"
+							stroke-width="1.5"
+							stroke="currentColor"
+							class="icon-close"
+						>
+							<path
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								d="M6 18L18 6M6 6l12 12"
+							/>
+						</svg>
+					</div>
+                    <div class="cart-total">
+                        <h3>Total:</h3>
+                        <span class="total-pagar">Q900</span>
+                    </div>
+				</div>
+			</div>
+
+
+
+			</header>
+		<div class="container-items">
+			<div class="item">
+				<figure>
+					<img
+						src="images23.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Bolso</h2>
+					<p class="price">Q99</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+			<div class="item">
+				<figure>
+					<img
+						src="images12.png"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tenis Puma</h2>
+					<p class="price">Q850</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+			<div class="item">
+				<figure>
+					<img
+						src="images18.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Traje Dama</h2>
+					<p class="price">Q120 </p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+			<div class="item">
+				<figure>
+					<img
+						src="images22.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Gorra</h2>
+					<p class="price">Q85</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images9.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Traje Dama  </h2>
+					<p class="price">Q115</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+			<div class="item">
+				<figure>
+					<img
+						src="images8.png"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tenis Dama</h2>
+					<p class="price">Q240</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+			<div class="item">
+				<figure>
+					<img
+						src="images7.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Sudadera</h2>
+					<p class="price">Q210</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images6.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Mochila</h2>
+					<p class="price">Q915</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images5.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tarrugos Dama</h2>
+					<p class="price">Q315</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+           
+			<div class="item">
+				<figure>
+					<img
+						src="images4.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tarrugos</h2>
+					<p class="price">Q570</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+           <div class="item">
+				<figure>
+					<img
+						src="images10.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Tenis Dama</h2>
+					<p class="price">Q110</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+
+
+
+			<div class="item">
+				<figure>
+					<img
+						src="images21.webp"
+						alt="producto"
+					/>
+				</figure>
+				<div class="info-product">
+					<h2>Raqueta de Tenis</h2>
+					<p class="price">Q210</p>
+					<button>Añadir al carrito</button>
+				</div>
+			</div>
+		</div>
+		
+
+
+
+
+
+		<section class="servicios">
+        <h2>Servicios Max</h2>
+
+
+		
+        <div class="services-content container">
+            <div class="service">
+                <h3>Ropa,calzados y mucho más</h3>
+                <hr>
+              <p>
+                Tienda Max nos  ofrece una gran variedad de productos deportivos, 
+                incluyendo ropa y calzado para diferentes deportes 
+                como running, fútbol, baloncesto, tenis, y más.
+              </p>
+
+            </div>
+
+        
+
+            </div>
+
+            <div class="service">
+                <h3>Lineas de producto</h3>
+                <hr>
+              <p>
+                Max cuenta con líneas especializadas como ACG 
+                (All Conditions Gear), Running, Tenis, Basketball, 
+                Football, y más, abarcando una amplia gama de 
+                deportes y actividades. 
+              </p>
+
+            </div>
+
+            <div class="service">
+                <h3>Devoluciones sin ticket</h3>
+                <hr>
+              <p>
+                Los miembros pueden devolver o cambiar productos sin 
+                necesidad de presentar el ticket de compra, utilizando 
+                la Tienda Max app.
+              </p>
+
+            </div>
+        </div>
+     </section>
+
+  <footer class="footer">
+    <div class="contenedor">
+        <div class="footer-row">
+
+           <div class="footer-links">
+               <h4>Recursos</h4>
+              <ul>
+                <li><a href="#">Buscar Tienda</a></li>
+                 <li><a href="#">Nuestros servicios</a></li>
+                  <li><a href="#">Politica de privacidad</a></li>
+                   <li><a href="#">Envianos tus Comentarios</a></li>
+               </ul>
+            </div>
+        
+           
+
+            <div class="footer-links">
+            <h4>Síguenos</h4>
+                <div class="social-link">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                </div>
+            </div> 
+
+        </div>
+    </div>
+
+   </footer>
+
+
+   
+  <script src="escrip.js"></script>
+
+
+
+
+
+        <script src="index.js"></script>
+	</body>
+</html>
+
+
